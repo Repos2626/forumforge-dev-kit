@@ -38,4 +38,4 @@ The repository is the add-on folder, `src/addons/ForumForge/DevKit`. The templat
 
 ## Licence
 
-Free to use on any forums you own or run, under the [ForumForge licence](https://forumforge.org/help/licence/).
+Do anything you like with it: use it, change it, share it, sell it or build your own add-on from it. You don't have to ask or give credit. The legal text is [MIT No Attribution](../LICENSE).
