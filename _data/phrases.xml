@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<phrases>
+  <phrase title="admin_navigation.ffdk" version_id="1000070" version_string="1.0.0"><![CDATA[Developer kit]]></phrase>
+  <phrase title="admin_navigation.ffdkClasses" version_id="1000070" version_string="1.0.0"><![CDATA[Class search]]></phrase>
+  <phrase title="admin_navigation.ffdkDemo" version_id="1000070" version_string="1.0.0"><![CDATA[Demo filler]]></phrase>
+  <phrase title="admin_navigation.ffdkRelease" version_id="1000070" version_string="1.0.0"><![CDATA[Release checker]]></phrase>
+  <phrase title="admin_navigation.ffdkSpeed" version_id="1000070" version_string="1.0.0"><![CDATA[Speed checker]]></phrase>
+  <phrase title="admin_permission.ffdkUse" version_id="1000070" version_string="1.0.0"><![CDATA[Use the developer kit]]></phrase>
+  <phrase title="ffdk_abstract" version_id="1000070" version_string="1.0.0"><![CDATA[abstract]]></phrase>
+  <phrase title="ffdk_add_example_content" version_id="1000070" version_string="1.0.0"><![CDATA[Add example content]]></phrase>
+  <phrase title="ffdk_add_pictures" version_id="1000070" version_string="1.0.0"><![CDATA[Add pictures]]></phrase>
+  <phrase title="ffdk_add_pictures_explain" version_id="1000070" version_string="1.0.0"><![CDATA[Adds avatars to most members and pictures to some threads. The pictures are drawn on your server, so nothing is downloaded.]]></phrase>
+  <phrase title="ffdk_add_reactions" version_id="1000070" version_string="1.0.0"><![CDATA[Add reactions]]></phrase>
+  <phrase title="ffdk_adding_example_content" version_id="1000070" version_string="1.0.0"><![CDATA[Adding example content]]></phrase>
+  <phrase title="ffdk_and_one_more_place" version_id="1000070" version_string="1.0.0"><![CDATA[and one more place]]></phrase>
+  <phrase title="ffdk_and_x_more_places" version_id="1000070" version_string="1.0.0"><![CDATA[and {number} more places]]></phrase>
+  <phrase title="ffdk_average_of_all_pages" version_id="1000070" version_string="1.0.0"><![CDATA[Average of all pages]]></phrase>
+  <phrase title="ffdk_bottom_left" version_id="1000070" version_string="1.0.0"><![CDATA[Bottom left]]></phrase>
+  <phrase title="ffdk_bottom_right" version_id="1000070" version_string="1.0.0"><![CDATA[Bottom right]]></phrase>
+  <phrase title="ffdk_categories_and_forums" version_id="1000070" version_string="1.0.0"><![CDATA[Categories and forums]]></phrase>
+  <phrase title="ffdk_check.clashes" version_id="1000070" version_string="1.0.0"><![CDATA[Clashes with other add-ons]]></phrase>
+  <phrase title="ffdk_check.details" version_id="1000070" version_string="1.0.0"><![CDATA[Add-on details]]></phrase>
+  <phrase title="ffdk_check.files" version_id="1000070" version_string="1.0.0"><![CDATA[Files]]></phrase>
+  <phrase title="ffdk_check.php" version_id="1000070" version_string="1.0.0"><![CDATA[PHP versions]]></phrase>
+  <phrase title="ffdk_check.phrases" version_id="1000070" version_string="1.0.0"><![CDATA[Phrases]]></phrase>
+  <phrase title="ffdk_check.templates" version_id="1000070" version_string="1.0.0"><![CDATA[Template modifications]]></phrase>
+  <phrase title="ffdk_check.uninstall" version_id="1000070" version_string="1.0.0"><![CDATA[Uninstalling]]></phrase>
+  <phrase title="ffdk_check.xenforo" version_id="1000070" version_string="1.0.0"><![CDATA[XenForo version]]></phrase>
+  <phrase title="ffdk_check_addon" version_id="1000070" version_string="1.0.0"><![CDATA[Check add-on]]></phrase>
+  <phrase title="ffdk_check_explain.clashes" version_id="1000070" version_string="1.0.0"><![CDATA[Nothing gets in the way of the other add-ons on this forum.]]></phrase>
+  <phrase title="ffdk_check_explain.details" version_id="1000070" version_string="1.0.0"><![CDATA[The details in addon.json are complete.]]></phrase>
+  <phrase title="ffdk_check_explain.files" version_id="1000070" version_string="1.0.0"><![CDATA[There are no left-over files and no test code.]]></phrase>
+  <phrase title="ffdk_check_explain.php" version_id="1000070" version_string="1.0.0"><![CDATA[The code fits the PHP versions that the add-on supports.]]></phrase>
+  <phrase title="ffdk_check_explain.phrases" version_id="1000070" version_string="1.0.0"><![CDATA[Every phrase that is used exists.]]></phrase>
+  <phrase title="ffdk_check_explain.templates" version_id="1000070" version_string="1.0.0"><![CDATA[Every template modification found its place.]]></phrase>
+  <phrase title="ffdk_check_explain.uninstall" version_id="1000070" version_string="1.0.0"><![CDATA[Uninstalling removes the tables and columns that the add-on adds.]]></phrase>
+  <phrase title="ffdk_check_explain.xenforo" version_id="1000070" version_string="1.0.0"><![CDATA[The classes and methods that the add-on uses exist in this version of XenForo.]]></phrase>
+  <phrase title="ffdk_class_not_found" version_id="1000070" version_string="1.0.0"><![CDATA[The class could not be found. It may have been renamed or removed.]]></phrase>
+  <phrase title="ffdk_class_search" version_id="1000070" version_string="1.0.0"><![CDATA[Class search]]></phrase>
+  <phrase title="ffdk_class_search_explain" version_id="1000070" version_string="1.0.0"><![CDATA[Find a PHP or CSS class of XenForo or an add-on by any part of its name.]]></phrase>
+  <phrase title="ffdk_command_line_x" version_id="1000070" version_string="1.0.0"><![CDATA[You can also run this check on the command line: {command}]]></phrase>
+  <phrase title="ffdk_copy_report" version_id="1000070" version_string="1.0.0"><![CDATA[Copy report]]></phrase>
+  <phrase title="ffdk_css_classes" version_id="1000070" version_string="1.0.0"><![CDATA[CSS classes]]></phrase>
+  <phrase title="ffdk_database_table" version_id="1000070" version_string="1.0.0"><![CDATA[Database table]]></phrase>
+  <phrase title="ffdk_demo_confirm" version_id="1000070" version_string="1.0.0"><![CDATA[This is a test forum, or I am happy for visitors to see the example content.]]></phrase>
+  <phrase title="ffdk_demo_filler" version_id="1000070" version_string="1.0.0"><![CDATA[Demo filler]]></phrase>
+  <phrase title="ffdk_demo_filler_explain" version_id="1000070" version_string="1.0.0"><![CDATA[Fills a test forum with realistic members, threads, replies and pictures, and removes them again when you are done.]]></phrase>
+  <phrase title="ffdk_demo_members_explain" version_id="1000070" version_string="1.0.0"><![CDATA[Example members have no password, so nobody can log in as one of them, and they never receive emails.]]></phrase>
+  <phrase title="ffdk_demo_needs_members" version_id="1000070" version_string="1.0.0"><![CDATA[Please add at least one example member, so that somebody can write the threads.]]></phrase>
+  <phrase title="ffdk_demo_threads_explain" version_id="1000070" version_string="1.0.0"><![CDATA[The threads are added to a new category called "Example forums", with dates in the last two months.]]></phrase>
+  <phrase title="ffdk_example_content_now" version_id="1000070" version_string="1.0.0"><![CDATA[Example content on this forum]]></phrase>
+  <phrase title="ffdk_extended_by" version_id="1000070" version_string="1.0.0"><![CDATA[Extended by]]></phrase>
+  <phrase title="ffdk_extended_by_x" version_id="1000070" version_string="1.0.0"><![CDATA[Extended by {addons}]]></phrase>
+  <phrase title="ffdk_extends" version_id="1000070" version_string="1.0.0"><![CDATA[Extends]]></phrase>
+  <phrase title="ffdk_feature_turned_off" version_id="1000070" version_string="1.0.0"><![CDATA[This feature is turned off. You can turn it on in the <a href="{link}">options of the Developer kit</a>.]]></phrase>
+  <phrase title="ffdk_file" version_id="1000070" version_string="1.0.0"><![CDATA[File]]></phrase>
+  <phrase title="ffdk_found.both_add_method" version_id="1000070" version_string="1.0.0"><![CDATA[{addon} also adds {method} to {class}. Only one of them is used. A prefix in the name prevents this.]]></phrase>
+  <phrase title="ffdk_found.both_replace_method" version_id="1000070" version_string="1.0.0"><![CDATA[{method} of {class} is also changed by {addon}, and one of the two does not call the original method. Only one of them may work.]]></phrase>
+  <phrase title="ffdk_found.callback_class_missing" version_id="1000070" version_string="1.0.0"><![CDATA[The class {class}, which {name} uses, does not exist.]]></phrase>
+  <phrase title="ffdk_found.callback_method_missing" version_id="1000070" version_string="1.0.0"><![CDATA[{method}, which {name} uses, does not exist.]]></phrase>
+  <phrase title="ffdk_found.class_missing" version_id="1000070" version_string="1.0.0"><![CDATA[The class {class} does not exist.]]></phrase>
+  <phrase title="ffdk_found.column_no_prefix" version_id="1000070" version_string="1.0.0"><![CDATA[The column {column} is added to {table} without a prefix. Another add-on or a later XenForo version could use the same name.]]></phrase>
+  <phrase title="ffdk_found.column_stays" version_id="1000070" version_string="1.0.0"><![CDATA[The column {column} in {table} is not removed when the add-on is uninstalled.]]></phrase>
+  <phrase title="ffdk_found.controller_missing" version_id="1000070" version_string="1.0.0"><![CDATA[The controller {controller} of the route {route} does not exist.]]></phrase>
+  <phrase title="ffdk_found.data_missing" version_id="1000070" version_string="1.0.0"><![CDATA[The _data folder is missing, so the add-on would install without its templates, phrases and options. Run {command} first.]]></phrase>
+  <phrase title="ffdk_found.data_older_than_output" version_id="1000070" version_string="1.0.0"><![CDATA[There are changes that have not been exported to the _data folder. Run {command} first.]]></phrase>
+  <phrase title="ffdk_found.debug_code" version_id="1000070" version_string="1.0.0"><![CDATA[There is test code left: {name}]]></phrase>
+  <phrase title="ffdk_found.deprecated" version_id="1000070" version_string="1.0.0"><![CDATA[{name} is deprecated since PHP {version} and will stop working in a later version.]]></phrase>
+  <phrase title="ffdk_found.event_missing" version_id="1000070" version_string="1.0.0"><![CDATA[The code event {event} does not exist, so its listener never runs.]]></phrase>
+  <phrase title="ffdk_found.extended_class_missing" version_id="1000070" version_string="1.0.0"><![CDATA[The add-on extends {class}, which does not exist in this version of XenForo.]]></phrase>
+  <phrase title="ffdk_found.file_not_for_release" version_id="1000070" version_string="1.0.0"><![CDATA[This file does not belong in a release.]]></phrase>
+  <phrase title="ffdk_found.files_stay" version_id="1000070" version_string="1.0.0"><![CDATA[The add-on writes files, but nothing in its uninstall steps deletes files.]]></phrase>
+  <phrase title="ffdk_found.icon_file_missing" version_id="1000070" version_string="1.0.0"><![CDATA[The icon {file} does not exist.]]></phrase>
+  <phrase title="ffdk_found.implicit_null" version_id="1000070" version_string="1.0.0"><![CDATA["{name}" is deprecated since PHP 8.4. Write a question mark before the type.]]></phrase>
+  <phrase title="ffdk_found.jquery" version_id="1000070" version_string="1.0.0"><![CDATA[This script uses jQuery, which XenForo 2.3 no longer loads.]]></phrase>
+  <phrase title="ffdk_found.json_field_empty" version_id="1000070" version_string="1.0.0"><![CDATA["{field}" is empty.]]></phrase>
+  <phrase title="ffdk_found.json_missing" version_id="1000070" version_string="1.0.0"><![CDATA[The file addon.json is missing or cannot be read.]]></phrase>
+  <phrase title="ffdk_found.large_file" version_id="1000070" version_string="1.0.0"><![CDATA[This file is large ({size}).]]></phrase>
+  <phrase title="ffdk_found.method_final" version_id="1000070" version_string="1.0.0"><![CDATA[{method} of {class} is final and cannot be changed.]]></phrase>
+  <phrase title="ffdk_found.method_parameters" version_id="1000070" version_string="1.0.0"><![CDATA[{method} does not have the same parameters as the original in {class}. PHP stops with an error when it loads the class.]]></phrase>
+  <phrase title="ffdk_found.modification_error" version_id="1000070" version_string="1.0.0"><![CDATA[The template modification {key} for {template} failed: {error}]]></phrase>
+  <phrase title="ffdk_found.modification_no_match" version_id="1000070" version_string="1.0.0"><![CDATA[The template modification {key} finds nothing to change in {template}.]]></phrase>
+  <phrase title="ffdk_found.modification_no_match_style" version_id="1000070" version_string="1.0.0"><![CDATA[The template modification {key} finds nothing to change in {template} in the style {style}, which has its own version of the template.]]></phrase>
+  <phrase title="ffdk_found.modification_not_applied" version_id="1000070" version_string="1.0.0"><![CDATA[The template modification {key} has not been applied to {template}. Rebuild the add-on and check again.]]></phrase>
+  <phrase title="ffdk_found.modification_off" version_id="1000070" version_string="1.0.0"><![CDATA[The template modification {key} is turned off.]]></phrase>
+  <phrase title="ffdk_found.needs_newer_php" version_id="1000070" version_string="1.0.0"><![CDATA[{name} needs PHP {version}, but the add-on allows PHP {minimum}.]]></phrase>
+  <phrase title="ffdk_found.no_php_requirement" version_id="1000070" version_string="1.0.0"><![CDATA[The add-on does not say which version of PHP it needs.]]></phrase>
+  <phrase title="ffdk_found.no_xf_requirement" version_id="1000070" version_string="1.0.0"><![CDATA[The add-on does not say which version of XenForo it needs, so it can be installed on versions it was not made for.]]></phrase>
+  <phrase title="ffdk_found.option_no_explanation" version_id="1000070" version_string="1.0.0"><![CDATA[The option {name} has no explanation.]]></phrase>
+  <phrase title="ffdk_found.parent_method_missing" version_id="1000070" version_string="1.0.0"><![CDATA[{method} calls the original method, but {class} has no such method.]]></phrase>
+  <phrase title="ffdk_found.parse_error" version_id="1000070" version_string="1.0.0"><![CDATA[PHP {version} cannot read this file: {error}]]></phrase>
+  <phrase title="ffdk_found.phrase_empty" version_id="1000070" version_string="1.0.0"><![CDATA[The phrase {name} is empty.]]></phrase>
+  <phrase title="ffdk_found.phrase_missing" version_id="1000070" version_string="1.0.0"><![CDATA[The phrase {name} does not exist. Visitors would see its name instead of a text.]]></phrase>
+  <phrase title="ffdk_found.removed" version_id="1000070" version_string="1.0.0"><![CDATA[{name} no longer exists since PHP {version}.]]></phrase>
+  <phrase title="ffdk_found.replaces_method" version_id="1000070" version_string="1.0.0"><![CDATA[{method} replaces the original method of {class} without calling it. Other add-ons and later XenForo versions that change it have no effect.]]></phrase>
+  <phrase title="ffdk_found.same_find" version_id="1000070" version_string="1.0.0"><![CDATA[The template modification {key} and one of {addon} change the same text in {template}, and at least one of them removes it. The second one may find nothing.]]></phrase>
+  <phrase title="ffdk_found.table_stays" version_id="1000070" version_string="1.0.0"><![CDATA[The table {table} is not removed when the add-on is uninstalled.]]></phrase>
+  <phrase title="ffdk_found.template_not_here" version_id="1000070" version_string="1.0.0"><![CDATA[The template modification {key} changes {template}, which does not exist on this forum. That is fine if it belongs to an add-on that is not installed here.]]></phrase>
+  <phrase title="ffdk_found.tests_in_release" version_id="1000070" version_string="1.0.0"><![CDATA[The tests are part of the release.]]></phrase>
+  <phrase title="ffdk_found.version_not_installed" version_id="1000070" version_string="1.0.0"><![CDATA[The files are version {file}, but version {installed} is installed. Upgrade the add-on here first, or the check uses old data.]]></phrase>
+  <phrase title="ffdk_found.widget_stays" version_id="1000070" version_string="1.0.0"><![CDATA[The widget {widget} is not removed when the add-on is uninstalled.]]></phrase>
+  <phrase title="ffdk_found.xf_method_missing" version_id="1000070" version_string="1.0.0"><![CDATA[{method} does not exist in this version of XenForo.]]></phrase>
+  <phrase title="ffdk_kind.admin_controller" version_id="1000070" version_string="1.0.0"><![CDATA[Admin controller]]></phrase>
+  <phrase title="ffdk_kind.api_controller" version_id="1000070" version_string="1.0.0"><![CDATA[API controller]]></phrase>
+  <phrase title="ffdk_kind.bb_code" version_id="1000070" version_string="1.0.0"><![CDATA[BB code]]></phrase>
+  <phrase title="ffdk_kind.command" version_id="1000070" version_string="1.0.0"><![CDATA[Command]]></phrase>
+  <phrase title="ffdk_kind.controller" version_id="1000070" version_string="1.0.0"><![CDATA[Controller]]></phrase>
+  <phrase title="ffdk_kind.controller_plugin" version_id="1000070" version_string="1.0.0"><![CDATA[Controller plugin]]></phrase>
+  <phrase title="ffdk_kind.cron" version_id="1000070" version_string="1.0.0"><![CDATA[Cron]]></phrase>
+  <phrase title="ffdk_kind.database" version_id="1000070" version_string="1.0.0"><![CDATA[Database]]></phrase>
+  <phrase title="ffdk_kind.entity" version_id="1000070" version_string="1.0.0"><![CDATA[Entity]]></phrase>
+  <phrase title="ffdk_kind.extension" version_id="1000070" version_string="1.0.0"><![CDATA[Class extension]]></phrase>
+  <phrase title="ffdk_kind.finder" version_id="1000070" version_string="1.0.0"><![CDATA[Finder]]></phrase>
+  <phrase title="ffdk_kind.import" version_id="1000070" version_string="1.0.0"><![CDATA[Importer]]></phrase>
+  <phrase title="ffdk_kind.install" version_id="1000070" version_string="1.0.0"><![CDATA[Installer]]></phrase>
+  <phrase title="ffdk_kind.job" version_id="1000070" version_string="1.0.0"><![CDATA[Job]]></phrase>
+  <phrase title="ffdk_kind.mvc" version_id="1000070" version_string="1.0.0"><![CDATA[Framework]]></phrase>
+  <phrase title="ffdk_kind.other" version_id="1000070" version_string="1.0.0"><![CDATA[Other]]></phrase>
+  <phrase title="ffdk_kind.repository" version_id="1000070" version_string="1.0.0"><![CDATA[Repository]]></phrase>
+  <phrase title="ffdk_kind.service" version_id="1000070" version_string="1.0.0"><![CDATA[Service]]></phrase>
+  <phrase title="ffdk_kind.template" version_id="1000070" version_string="1.0.0"><![CDATA[Template system]]></phrase>
+  <phrase title="ffdk_kind.view" version_id="1000070" version_string="1.0.0"><![CDATA[View]]></phrase>
+  <phrase title="ffdk_kind.widget" version_id="1000070" version_string="1.0.0"><![CDATA[Widget]]></phrase>
+  <phrase title="ffdk_kind_explain.admin_controller" version_id="1000070" version_string="1.0.0"><![CDATA[Handles the pages of the admin panel.]]></phrase>
+  <phrase title="ffdk_kind_explain.api_controller" version_id="1000070" version_string="1.0.0"><![CDATA[Handles requests to the REST API.]]></phrase>
+  <phrase title="ffdk_kind_explain.bb_code" version_id="1000070" version_string="1.0.0"><![CDATA[Reads or shows BB code.]]></phrase>
+  <phrase title="ffdk_kind_explain.command" version_id="1000070" version_string="1.0.0"><![CDATA[Runs on the command line.]]></phrase>
+  <phrase title="ffdk_kind_explain.controller" version_id="1000070" version_string="1.0.0"><![CDATA[Handles the pages that visitors open on the forum.]]></phrase>
+  <phrase title="ffdk_kind_explain.controller_plugin" version_id="1000070" version_string="1.0.0"><![CDATA[Actions that several controllers share, such as editing or deleting.]]></phrase>
+  <phrase title="ffdk_kind_explain.cron" version_id="1000070" version_string="1.0.0"><![CDATA[Runs at set times.]]></phrase>
+  <phrase title="ffdk_kind_explain.database" version_id="1000070" version_string="1.0.0"><![CDATA[Part of the connection to the database.]]></phrase>
+  <phrase title="ffdk_kind_explain.entity" version_id="1000070" version_string="1.0.0"><![CDATA[One row of a database table, such as a thread or a member, with its rules.]]></phrase>
+  <phrase title="ffdk_kind_explain.extension" version_id="1000070" version_string="1.0.0"><![CDATA[Changes a class of XenForo or another add-on.]]></phrase>
+  <phrase title="ffdk_kind_explain.finder" version_id="1000070" version_string="1.0.0"><![CDATA[Builds database queries that return entities.]]></phrase>
+  <phrase title="ffdk_kind_explain.import" version_id="1000070" version_string="1.0.0"><![CDATA[Imports content from another forum.]]></phrase>
+  <phrase title="ffdk_kind_explain.install" version_id="1000070" version_string="1.0.0"><![CDATA[Part of XenForo's installation and upgrades.]]></phrase>
+  <phrase title="ffdk_kind_explain.job" version_id="1000070" version_string="1.0.0"><![CDATA[Does long work in small steps in the background.]]></phrase>
+  <phrase title="ffdk_kind_explain.mvc" version_id="1000070" version_string="1.0.0"><![CDATA[Part of the framework that controllers and entities are built on.]]></phrase>
+  <phrase title="ffdk_kind_explain.other" version_id="1000070" version_string="1.0.0"><![CDATA[Does not belong to one of the common kinds.]]></phrase>
+  <phrase title="ffdk_kind_explain.repository" version_id="1000070" version_string="1.0.0"><![CDATA[Collects common ways to find and update one type of content.]]></phrase>
+  <phrase title="ffdk_kind_explain.service" version_id="1000070" version_string="1.0.0"><![CDATA[Does one larger task from start to finish, such as creating a thread.]]></phrase>
+  <phrase title="ffdk_kind_explain.template" version_id="1000070" version_string="1.0.0"><![CDATA[Part of the system that turns templates into pages.]]></phrase>
+  <phrase title="ffdk_kind_explain.view" version_id="1000070" version_string="1.0.0"><![CDATA[Prepares the output of a page.]]></phrase>
+  <phrase title="ffdk_kind_explain.widget" version_id="1000070" version_string="1.0.0"><![CDATA[Shows a block that administrators can place on the forum.]]></phrase>
+  <phrase title="ffdk_kind_of_class" version_id="1000070" version_string="1.0.0"><![CDATA[Kind of class]]></phrase>
+  <phrase title="ffdk_level.note" version_id="1000070" version_string="1.0.0"><![CDATA[Note]]></phrase>
+  <phrase title="ffdk_level.problem" version_id="1000070" version_string="1.0.0"><![CDATA[Problem]]></phrase>
+  <phrase title="ffdk_level.warning" version_id="1000070" version_string="1.0.0"><![CDATA[Warning]]></phrase>
+  <phrase title="ffdk_line_x" version_id="1000070" version_string="1.0.0"><![CDATA[line {line}]]></phrase>
+  <phrase title="ffdk_measuring_done" version_id="1000070" version_string="1.0.0"><![CDATA[Finished.]]></phrase>
+  <phrase title="ffdk_measuring_failed" version_id="1000070" version_string="1.0.0"><![CDATA[The page {page} could not be measured. Check that you are logged in to the forum with an account that can use the developer kit.]]></phrase>
+  <phrase title="ffdk_measuring_x_of_y" version_id="1000070" version_string="1.0.0"><![CDATA[Measuring {number} of {total}…]]></phrase>
+  <phrase title="ffdk_methods" version_id="1000070" version_string="1.0.0"><![CDATA[Public and protected methods]]></phrase>
+  <phrase title="ffdk_most_replies_per_thread" version_id="1000070" version_string="1.0.0"><![CDATA[Most replies per thread]]></phrase>
+  <phrase title="ffdk_no_addon_extends_this" version_id="1000070" version_string="1.0.0"><![CDATA[No add-on extends this class.]]></phrase>
+  <phrase title="ffdk_one_note" version_id="1000070" version_string="1.0.0"><![CDATA[1 note]]></phrase>
+  <phrase title="ffdk_one_problem" version_id="1000070" version_string="1.0.0"><![CDATA[1 problem]]></phrase>
+  <phrase title="ffdk_one_warning" version_id="1000070" version_string="1.0.0"><![CDATA[1 warning]]></phrase>
+  <phrase title="ffdk_page_on_other_site" version_id="1000070" version_string="1.0.0"><![CDATA[The page {page} is not on this forum.]]></phrase>
+  <phrase title="ffdk_page_summary_x" version_id="1000070" version_string="1.0.0"><![CDATA[{time} in total, {queries} queries]]></phrase>
+  <phrase title="ffdk_pages_to_measure" version_id="1000070" version_string="1.0.0"><![CDATA[Pages to measure]]></phrase>
+  <phrase title="ffdk_pages_to_measure_explain" version_id="1000070" version_string="1.0.0"><![CDATA[Enter one address of this forum per line, up to 20.]]></phrase>
+  <phrase title="ffdk_part_of_class_name" version_id="1000070" version_string="1.0.0"><![CDATA[Part of the class name]]></phrase>
+  <phrase title="ffdk_part_of_css_name_explain" version_id="1000070" version_string="1.0.0"><![CDATA[For example <b>message</b> or <b>button primary</b>. Every word has to be in the name, in any order.]]></phrase>
+  <phrase title="ffdk_part_of_php_name_explain" version_id="1000070" version_string="1.0.0"><![CDATA[For example <b>thread</b> or <b>thread creator</b>. Every word has to be in the name, in any order. Short names such as <b>XF:Thread</b> also work.]]></phrase>
+  <phrase title="ffdk_php_classes" version_id="1000070" version_string="1.0.0"><![CDATA[PHP classes]]></phrase>
+  <phrase title="ffdk_please_confirm" version_id="1000070" version_string="1.0.0"><![CDATA[Please confirm]]></phrase>
+  <phrase title="ffdk_please_confirm_demo" version_id="1000070" version_string="1.0.0"><![CDATA[Please confirm that visitors may see the example content.]]></phrase>
+  <phrase title="ffdk_release_addon_explain" version_id="1000070" version_string="1.0.0"><![CDATA[The add-on has to be installed on this forum, so that its templates, phrases and options can be checked.]]></phrase>
+  <phrase title="ffdk_release_checker" version_id="1000070" version_string="1.0.0"><![CDATA[Release checker]]></phrase>
+  <phrase title="ffdk_release_checker_explain" version_id="1000070" version_string="1.0.0"><![CDATA[Finds things in an add-on that would go wrong on a customer's forum. The add-on's files are only read, and nothing is changed.]]></phrase>
+  <phrase title="ffdk_remove_example_content" version_id="1000070" version_string="1.0.0"><![CDATA[Remove example content]]></phrase>
+  <phrase title="ffdk_remove_example_content_confirm" version_id="1000070" version_string="1.0.0"><![CDATA[This permanently deletes the members, threads and forums that the demo filler added. Your own content is not touched. Example threads in which a real member has posted are kept, together with the example members who posted in them.]]></phrase>
+  <phrase title="ffdk_removing_example_content" version_id="1000070" version_string="1.0.0"><![CDATA[Removing example content]]></phrase>
+  <phrase title="ffdk_report_copied" version_id="1000070" version_string="1.0.0"><![CDATA[The report was copied to the clipboard.]]></phrase>
+  <phrase title="ffdk_results" version_id="1000070" version_string="1.0.0"><![CDATA[Results]]></phrase>
+  <phrase title="ffdk_short_name_x" version_id="1000070" version_string="1.0.0"><![CDATA[Short name: {name}]]></phrase>
+  <phrase title="ffdk_speed_checker" version_id="1000070" version_string="1.0.0"><![CDATA[Speed checker]]></phrase>
+  <phrase title="ffdk_speed_checker_explain" version_id="1000070" version_string="1.0.0"><![CDATA[Opens pages of your forum with your own account and shows how many queries and how much time each add-on adds.]]></phrase>
+  <phrase title="ffdk_start_measuring" version_id="1000070" version_string="1.0.0"><![CDATA[Start measuring]]></phrase>
+  <phrase title="ffdk_times_to_measure" version_id="1000070" version_string="1.0.0"><![CDATA[Measure each page]]></phrase>
+  <phrase title="ffdk_times_to_measure_explain" version_id="1000070" version_string="1.0.0"><![CDATA[Number of times each page is opened. The middle value is shown, so that one slow visit does not change the result.]]></phrase>
+  <phrase title="ffdk_ui.addon" version_id="1000070" version_string="1.0.0"><![CDATA[Add-on]]></phrase>
+  <phrase title="ffdk_ui.changed_by" version_id="1000070" version_string="1.0.0"><![CDATA[changed by {addons}]]></phrase>
+  <phrase title="ffdk_ui.changed_in_style" version_id="1000070" version_string="1.0.0"><![CDATA[changed in this style]]></phrase>
+  <phrase title="ffdk_ui.classes_used" version_id="1000070" version_string="1.0.0"><![CDATA[Classes used on this page]]></phrase>
+  <phrase title="ffdk_ui.classes_used_hint" version_id="1000070" version_string="1.0.0"><![CDATA[Without the parts that every page uses]]></phrase>
+  <phrase title="ffdk_ui.close" version_id="1000070" version_string="1.0.0"><![CDATA[Close]]></phrase>
+  <phrase title="ffdk_ui.container_template" version_id="1000070" version_string="1.0.0"><![CDATA[This part comes from PAGE_CONTAINER.]]></phrase>
+  <phrase title="ffdk_ui.controller" version_id="1000070" version_string="1.0.0"><![CDATA[Controller]]></phrase>
+  <phrase title="ffdk_ui.copied" version_id="1000070" version_string="1.0.0"><![CDATA[Copied]]></phrase>
+  <phrase title="ffdk_ui.copy" version_id="1000070" version_string="1.0.0"><![CDATA[Copy]]></phrase>
+  <phrase title="ffdk_ui.copy_failed" version_id="1000070" version_string="1.0.0"><![CDATA[Not copied]]></phrase>
+  <phrase title="ffdk_ui.copy_rule" version_id="1000070" version_string="1.0.0"><![CDATA[Copy for extra.less]]></phrase>
+  <phrase title="ffdk_ui.css_classes" version_id="1000070" version_string="1.0.0"><![CDATA[CSS classes]]></phrase>
+  <phrase title="ffdk_ui.css_rules" version_id="1000070" version_string="1.0.0"><![CDATA[Rules that set its look]]></phrase>
+  <phrase title="ffdk_ui.css_rules_hint" version_id="1000070" version_string="1.0.0"><![CDATA[As written in the templates of this style]]></phrase>
+  <phrase title="ffdk_ui.extended_by" version_id="1000070" version_string="1.0.0"><![CDATA[extended by {addons}]]></phrase>
+  <phrase title="ffdk_ui.extends" version_id="1000070" version_string="1.0.0"><![CDATA[extends {name}]]></phrase>
+  <phrase title="ffdk_ui.fact_memory" version_id="1000070" version_string="1.0.0"><![CDATA[memory]]></phrase>
+  <phrase title="ffdk_ui.fact_queries" version_id="1000070" version_string="1.0.0"><![CDATA[queries in {time}]]></phrase>
+  <phrase title="ffdk_ui.fact_total" version_id="1000070" version_string="1.0.0"><![CDATA[for this page]]></phrase>
+  <phrase title="ffdk_ui.filter_classes" version_id="1000070" version_string="1.0.0"><![CDATA[Filter classes]]></phrase>
+  <phrase title="ffdk_ui.filter_templates" version_id="1000070" version_string="1.0.0"><![CDATA[Filter templates]]></phrase>
+  <phrase title="ffdk_ui.kind_controller" version_id="1000070" version_string="1.0.0"><![CDATA[Controllers]]></phrase>
+  <phrase title="ffdk_ui.kind_controller_plugin" version_id="1000070" version_string="1.0.0"><![CDATA[Controller plugins]]></phrase>
+  <phrase title="ffdk_ui.kind_entity" version_id="1000070" version_string="1.0.0"><![CDATA[Entities]]></phrase>
+  <phrase title="ffdk_ui.kind_extension" version_id="1000070" version_string="1.0.0"><![CDATA[Class extensions of add-ons]]></phrase>
+  <phrase title="ffdk_ui.kind_finder" version_id="1000070" version_string="1.0.0"><![CDATA[Finders]]></phrase>
+  <phrase title="ffdk_ui.kind_other" version_id="1000070" version_string="1.0.0"><![CDATA[Other add-on classes]]></phrase>
+  <phrase title="ffdk_ui.kind_repository" version_id="1000070" version_string="1.0.0"><![CDATA[Repositories]]></phrase>
+  <phrase title="ffdk_ui.kind_service" version_id="1000070" version_string="1.0.0"><![CDATA[Services]]></phrase>
+  <phrase title="ffdk_ui.kind_view" version_id="1000070" version_string="1.0.0"><![CDATA[Views]]></phrase>
+  <phrase title="ffdk_ui.kind_widget" version_id="1000070" version_string="1.0.0"><![CDATA[Widgets]]></phrase>
+  <phrase title="ffdk_ui.line" version_id="1000070" version_string="1.0.0"><![CDATA[line {number}]]></phrase>
+  <phrase title="ffdk_ui.loading" version_id="1000070" version_string="1.0.0"><![CDATA[Loading…]]></phrase>
+  <phrase title="ffdk_ui.macro" version_id="1000070" version_string="1.0.0"><![CDATA[macro {name}]]></phrase>
+  <phrase title="ffdk_ui.matches_many" version_id="1000070" version_string="1.0.0"><![CDATA[Matches {number} parts of this page.]]></phrase>
+  <phrase title="ffdk_ui.matches_one" version_id="1000070" version_string="1.0.0"><![CDATA[Matches this part only.]]></phrase>
+  <phrase title="ffdk_ui.no_classes" version_id="1000070" version_string="1.0.0"><![CDATA[This part has no CSS classes.]]></phrase>
+  <phrase title="ffdk_ui.no_rules" version_id="1000070" version_string="1.0.0"><![CDATA[No rule in the templates of this style is made for these classes.]]></phrase>
+  <phrase title="ffdk_ui.nothing_found" version_id="1000070" version_string="1.0.0"><![CDATA[Nothing found.]]></phrase>
+  <phrase title="ffdk_ui.open_hint" version_id="1000070" version_string="1.0.0"><![CDATA[Inspect this page]]></phrase>
+  <phrase title="ffdk_ui.own_template" version_id="1000070" version_string="1.0.0"><![CDATA[Your own template]]></phrase>
+  <phrase title="ffdk_ui.pick" version_id="1000070" version_string="1.0.0"><![CDATA[Select a part]]></phrase>
+  <phrase title="ffdk_ui.pick_first" version_id="1000070" version_string="1.0.0"><![CDATA[Click "Select a part", then click anything on the page.]]></phrase>
+  <phrase title="ffdk_ui.pick_first_hint" version_id="1000070" version_string="1.0.0"><![CDATA[You then see its CSS classes, the rules that set its look and the template it comes from. Press Esc to stop.]]></phrase>
+  <phrase title="ffdk_ui.queries" version_id="1000070" version_string="1.0.0"><![CDATA[Queries]]></phrase>
+  <phrase title="ffdk_ui.repeated" version_id="1000070" version_string="1.0.0"><![CDATA[Repeated queries]]></phrase>
+  <phrase title="ffdk_ui.repeated_hint" version_id="1000070" version_string="1.0.0"><![CDATA[Often a sign that something is loaded one by one]]></phrase>
+  <phrase title="ffdk_ui.rules_failed" version_id="1000070" version_string="1.0.0"><![CDATA[The rules could not be loaded. Reload the page and try again.]]></phrase>
+  <phrase title="ffdk_ui.selector" version_id="1000070" version_string="1.0.0"><![CDATA[Selector]]></phrase>
+  <phrase title="ffdk_ui.selector_hint" version_id="1000070" version_string="1.0.0"><![CDATA[Tick classes above, or type your own]]></phrase>
+  <phrase title="ffdk_ui.selector_wrong" version_id="1000070" version_string="1.0.0"><![CDATA[This is not a valid selector.]]></phrase>
+  <phrase title="ffdk_ui.slowest" version_id="1000070" version_string="1.0.0"><![CDATA[Slowest queries]]></phrase>
+  <phrase title="ffdk_ui.speed_note" version_id="1000070" version_string="1.0.0"><![CDATA[Measuring takes a little time itself, so compare the add-ons with each other. Add-ons that take no measurable time are left out. Time in other PHP code of an add-on, such as class extensions, cannot be measured separately and is not included. Changes an add-on makes to a XenForo template count as XenForo.]]></phrase>
+  <phrase title="ffdk_ui.style_properties" version_id="1000070" version_string="1.0.0"><![CDATA[Style properties:]]></phrase>
+  <phrase title="ffdk_ui.tab_part" version_id="1000070" version_string="1.0.0"><![CDATA[Selected part]]></phrase>
+  <phrase title="ffdk_ui.tab_php" version_id="1000070" version_string="1.0.0"><![CDATA[PHP classes]]></phrase>
+  <phrase title="ffdk_ui.tab_speed" version_id="1000070" version_string="1.0.0"><![CDATA[Speed]]></phrase>
+  <phrase title="ffdk_ui.tab_templates" version_id="1000070" version_string="1.0.0"><![CDATA[Templates]]></phrase>
+  <phrase title="ffdk_ui.template" version_id="1000070" version_string="1.0.0"><![CDATA[Template]]></phrase>
+  <phrase title="ffdk_ui.templates" version_id="1000070" version_string="1.0.0"><![CDATA[Templates]]></phrase>
+  <phrase title="ffdk_ui.templates_hint" version_id="1000070" version_string="1.0.0"><![CDATA[The nearest one is first]]></phrase>
+  <phrase title="ffdk_ui.templates_used" version_id="1000070" version_string="1.0.0"><![CDATA[Templates used on this page]]></phrase>
+  <phrase title="ffdk_ui.templates_used_hint" version_id="1000070" version_string="1.0.0"><![CDATA[Click a name to edit the template]]></phrase>
+  <phrase title="ffdk_ui.this_page" version_id="1000070" version_string="1.0.0"><![CDATA[This page]]></phrase>
+  <phrase title="ffdk_ui.time_listeners" version_id="1000070" version_string="1.0.0"><![CDATA[Listener time]]></phrase>
+  <phrase title="ffdk_ui.time_queries" version_id="1000070" version_string="1.0.0"><![CDATA[Query time]]></phrase>
+  <phrase title="ffdk_ui.time_templates" version_id="1000070" version_string="1.0.0"><![CDATA[Template time]]></phrase>
+  <phrase title="ffdk_ui.time_total" version_id="1000070" version_string="1.0.0"><![CDATA[Total]]></phrase>
+  <phrase title="ffdk_ui.times" version_id="1000070" version_string="1.0.0"><![CDATA[{number} times]]></phrase>
+  <phrase title="ffdk_ui.title" version_id="1000070" version_string="1.0.0"><![CDATA[Developer kit]]></phrase>
+  <phrase title="ffdk_ui.view" version_id="1000070" version_string="1.0.0"><![CDATA[View]]></phrase>
+  <phrase title="ffdk_use_it_in_code" version_id="1000070" version_string="1.0.0"><![CDATA[Use it in code]]></phrase>
+  <phrase title="ffdk_x_notes" version_id="1000070" version_string="1.0.0"><![CDATA[{number} notes]]></phrase>
+  <phrase title="ffdk_x_problems" version_id="1000070" version_string="1.0.0"><![CDATA[{number} problems]]></phrase>
+  <phrase title="ffdk_x_warnings" version_id="1000070" version_string="1.0.0"><![CDATA[{number} warnings]]></phrase>
+  <phrase title="option.ffdkButtonSide" version_id="1000070" version_string="1.0.0"><![CDATA[Position of the button on the forum]]></phrase>
+  <phrase title="option.ffdkClassSearch" version_id="1000070" version_string="1.0.0"><![CDATA[Class search]]></phrase>
+  <phrase title="option.ffdkCssClasses" version_id="1000070" version_string="1.0.0"><![CDATA[Page inspector: CSS classes]]></phrase>
+  <phrase title="option.ffdkDemoFiller" version_id="1000070" version_string="1.0.0"><![CDATA[Demo filler]]></phrase>
+  <phrase title="option.ffdkPhpClasses" version_id="1000070" version_string="1.0.0"><![CDATA[Page inspector: PHP classes]]></phrase>
+  <phrase title="option.ffdkReleaseChecker" version_id="1000070" version_string="1.0.0"><![CDATA[Release checker]]></phrase>
+  <phrase title="option.ffdkSpeedChecker" version_id="1000070" version_string="1.0.0"><![CDATA[Speed checker]]></phrase>
+  <phrase title="option.ffdkTemplates" version_id="1000070" version_string="1.0.0"><![CDATA[Page inspector: Templates]]></phrase>
+  <phrase title="option_explain.ffdkButtonSide" version_id="1000070" version_string="1.0.0"><![CDATA[Select the bottom corner in which the button that opens the page inspector appears.]]></phrase>
+  <phrase title="option_explain.ffdkClassSearch" version_id="1000070" version_string="1.0.0"><![CDATA[Adds a page to the admin panel that finds PHP and CSS classes by a part of their name.]]></phrase>
+  <phrase title="option_explain.ffdkCssClasses" version_id="1000070" version_string="1.0.0"><![CDATA[Shows the CSS classes of any part of a page, the rules that set its look, and a selector you can copy to extra.less.]]></phrase>
+  <phrase title="option_explain.ffdkDemoFiller" version_id="1000070" version_string="1.0.0"><![CDATA[Adds a page to the admin panel that fills a test forum with example content and removes it again. Turn this off on a live forum.]]></phrase>
+  <phrase title="option_explain.ffdkPhpClasses" version_id="1000070" version_string="1.0.0"><![CDATA[Lists the controller, entities and other PHP classes that were used to make a page.]]></phrase>
+  <phrase title="option_explain.ffdkReleaseChecker" version_id="1000070" version_string="1.0.0"><![CDATA[Adds a page to the admin panel that checks an add-on for problems before you release it.]]></phrase>
+  <phrase title="option_explain.ffdkSpeedChecker" version_id="1000070" version_string="1.0.0"><![CDATA[Shows how many queries and how much time each add-on adds to a page, on the forum and in the admin panel.]]></phrase>
+  <phrase title="option_explain.ffdkTemplates" version_id="1000070" version_string="1.0.0"><![CDATA[Shows which template each part of a page comes from, and which add-ons change it.]]></phrase>
+  <phrase title="option_group.ffdk" version_id="1000070" version_string="1.0.0"><![CDATA[[ForumF] Developer kit]]></phrase>
+  <phrase title="option_group_description.ffdk" version_id="1000070" version_string="1.0.0"><![CDATA[Turn the features you don't need off. Only administrators with the "Use the developer kit" permission see any of them.]]></phrase>
+</phrases>

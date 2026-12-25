@@ -1,0 +1,41 @@
+<xf:title>{{ phrase('ffdk_demo_filler') }}</xf:title>
+<xf:description>{{ phrase('ffdk_demo_filler_explain') }}</xf:description>
+
+<xf:if is="$hasContent">
+	<div class="block">
+		<div class="block-container">
+			<h2 class="block-header">{{ phrase('ffdk_example_content_now') }}</h2>
+			<div class="block-body">
+				<xf:formrow label="{{ phrase('members') }}">{$counts.user|number}</xf:formrow>
+				<xf:formrow label="{{ phrase('threads') }}">{$counts.thread|number}</xf:formrow>
+				<xf:formrow label="{{ phrase('ffdk_categories_and_forums') }}">{$counts.node|number}</xf:formrow>
+			</div>
+			<div class="block-footer">
+				<span class="block-footer-controls"><xf:button href="{{ link('dev-kit/demo/remove') }}" icon="delete" overlay="true">{{ phrase('ffdk_remove_example_content') }}</xf:button></span>
+			</div>
+		</div>
+	</div>
+</xf:if>
+
+<xf:form action="{{ link('dev-kit/demo') }}" class="block" ajax="true">
+	<div class="block-container">
+		<h2 class="block-header">{{ phrase('ffdk_add_example_content') }}</h2>
+		<div class="block-body">
+			<xf:numberboxrow name="members" value="{{ $hasContent ? 0 : 20 }}" min="0" max="{$max.members}" label="{{ phrase('members') }}" explain="{{ phrase('ffdk_demo_members_explain') }}" />
+			<xf:numberboxrow name="threads" value="30" min="0" max="{$max.threads}" label="{{ phrase('threads') }}" explain="{{ phrase('ffdk_demo_threads_explain') }}" />
+			<xf:numberboxrow name="replies" value="8" min="0" max="{$max.replies}" label="{{ phrase('ffdk_most_replies_per_thread') }}" />
+			<xf:radiorow name="pictures" value="1" label="{{ phrase('ffdk_add_pictures') }}" explain="{{ phrase('ffdk_add_pictures_explain') }}">
+				<xf:option value="1">{{ phrase('yes') }}</xf:option>
+				<xf:option value="0">{{ phrase('no') }}</xf:option>
+			</xf:radiorow>
+			<xf:radiorow name="reactions" value="1" label="{{ phrase('ffdk_add_reactions') }}">
+				<xf:option value="1">{{ phrase('yes') }}</xf:option>
+				<xf:option value="0">{{ phrase('no') }}</xf:option>
+			</xf:radiorow>
+			<xf:checkboxrow label="{{ phrase('ffdk_please_confirm') }}">
+				<xf:option name="confirm" value="1">{{ phrase('ffdk_demo_confirm') }}</xf:option>
+			</xf:checkboxrow>
+		</div>
+		<xf:submitrow icon="add" submit="{{ phrase('ffdk_add_example_content') }}" />
+	</div>
+</xf:form>

@@ -1,0 +1,58 @@
+.ffdkCode
+{
+	font-family: @xf-fontFamilyCode;
+	font-size: @xf-fontSizeSmall;
+	overflow-wrap: anywhere;
+
+	&--main
+	{
+		font-weight: @xf-fontWeightHeavy;
+	}
+}
+
+.ffdkSelector
+{
+	display: block;
+}
+
+.ffdkCounts
+{
+	display: flex;
+	flex-wrap: wrap;
+	gap: @xf-paddingMedium;
+}
+
+.ffdkLevel
+{
+	display: inline-block;
+	padding: 1px 7px;
+	border-radius: @xf-borderRadiusSmall;
+	font-size: @xf-fontSizeSmall;
+	white-space: nowrap;
+
+	&--problem { background: @xf-errorBg; color: @xf-errorColor; }
+	&--warning { background: @xf-warningBg; color: @xf-warningColor; }
+	&--note { background: @xf-contentAltBg; color: @xf-textColorDimmed; }
+}
+
+.ffdkFine
+{
+	color: @xf-textColorMuted;
+}
+
+.ffdkStatus
+{
+	margin-left: @xf-paddingMedium;
+}
+
+.ffdkNumber
+{
+	text-align: right;
+	white-space: nowrap;
+	font-variant-numeric: tabular-nums;
+}
+
+.ffdkTable
+{
+	overflow-x: auto;
+}

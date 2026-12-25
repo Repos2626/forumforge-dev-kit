@@ -1,0 +1,86 @@
+<xf:title>{{ phrase('ffdk_class_search') }}</xf:title>
+<xf:description>{{ phrase('ffdk_class_search_explain') }}</xf:description>
+<xf:css src="ffdk_admin.less" />
+
+<div class="block">
+	<h2 class="block-tabHeader tabs hScroller" data-xf-init="h-scroller">
+		<span class="hScroller-scroll">
+			<a href="{{ link('dev-kit/classes', null, {'type': 'php', 'q': $input.q}) }}" class="tabs-tab {{ $input.type == 'php' ? 'is-active' : '' }}">{{ phrase('ffdk_php_classes') }}</a>
+			<a href="{{ link('dev-kit/classes', null, {'type': 'css', 'q': $input.q}) }}" class="tabs-tab {{ $input.type == 'css' ? 'is-active' : '' }}">{{ phrase('ffdk_css_classes') }}</a>
+		</span>
+	</h2>
+	<xf:form action="{{ link('dev-kit/classes') }}" method="get" class="block-container">
+		<div class="block-body">
+			<input type="hidden" name="type" value="{$input.type}" />
+			<xf:textboxrow name="q" value="{$input.q}" autofocus="autofocus" autocomplete="off" spellcheck="false" type="search"
+				label="{{ phrase('ffdk_part_of_class_name') }}"
+				explain="{{ $input.type == 'css' ? phrase('ffdk_part_of_css_name_explain') : phrase('ffdk_part_of_php_name_explain') }}" />
+			<xf:if is="$input.type == 'php'">
+				<xf:selectrow name="kind" value="{$input.kind}" label="{{ phrase('ffdk_kind_of_class') }}">
+					<xf:option value="">{{ phrase('any') }}</xf:option>
+					<xf:options source="$kinds" />
+				</xf:selectrow>
+				<xf:selectrow name="addon_id" value="{$input.addon_id}" label="{{ phrase('add_on') }}">
+					<xf:option value="">{{ phrase('any') }}</xf:option>
+					<xf:option value="XF">XenForo</xf:option>
+					<xf:options source="$addOns" />
+				</xf:selectrow>
+			<xf:else />
+				<xf:selectrow name="style_id" value="{$input.style_id}" label="{{ phrase('style') }}">
+					<xf:options source="$styles" />
+				</xf:selectrow>
+			</xf:if>
+		</div>
+		<xf:submitrow icon="search" submit="{{ phrase('button.search') }}" />
+	</xf:form>
+</div>
+
+<xf:if is="$results is not empty">
+	<div class="block">
+		<div class="block-container">
+			<h2 class="block-header">{{ phrase('ffdk_results') }}</h2>
+			<div class="block-body">
+				<xf:datalist>
+					<xf:if is="$input.type == 'php'">
+						<xf:foreach loop="$results" value="$result">
+							<xf:datarow rowclass="dataList-row--noHover">
+								<xf:cell class="dataList-cell--main">
+									<a href="{{ link('dev-kit/classes/view', null, {'class': $result.class}) }}" class="ffdkCode ffdkCode--main">{$result.class}</a>
+									<div class="dataList-subRow ffdkCode">{$result.file}</div>
+									<xf:if is="$result.by">
+										<div class="dataList-subRow">{{ phrase('ffdk_extended_by_x', {'addons': $result.by}) }}</div>
+									</xf:if>
+								</xf:cell>
+								<xf:cell>{$kinds.{$result.kind}}<xf:if is="$result.short"><div class="dataList-subRow ffdkCode">{$result.short}</div></xf:if></xf:cell>
+								<xf:cell>{$result.addon}</xf:cell>
+							</xf:datarow>
+						</xf:foreach>
+					<xf:else />
+						<xf:foreach loop="$results" value="$result">
+							<xf:datarow rowclass="dataList-row--noHover">
+								<xf:cell class="dataList-cell--main">
+									<span class="ffdkCode ffdkCode--main">.{$result.class}</span>
+									<xf:foreach loop="$result.rules" value="$rule">
+										<div class="dataList-subRow">
+											<xf:if is="$rule.link && $xf.visitor.hasAdminPermission('style')"><a href="{$rule.link}" class="ffdkCode">{$rule.template}</a><xf:else /><span class="ffdkCode">{$rule.template}</span></xf:if>,
+											{{ phrase('ffdk_line_x', {'line': $rule.line}) }}<xf:if is="$rule.addon"> · {$rule.addon}</xf:if>
+											<span class="ffdkCode ffdkSelector">{$rule.selector}</span>
+										</div>
+									</xf:foreach>
+									<xf:if is="$result.more">
+										<div class="dataList-subRow">{{ $result.more == 1 ? phrase('ffdk_and_one_more_place') : phrase('ffdk_and_x_more_places', {'number': number($result.more)}) }}</div>
+									</xf:if>
+								</xf:cell>
+							</xf:datarow>
+						</xf:foreach>
+					</xf:if>
+				</xf:datalist>
+			</div>
+			<div class="block-footer">
+				<span class="block-footer-counter">{{ phrase('showing_x_of_y_items', {'count': number(count($results)), 'total': number($total)}) }}</span>
+			</div>
+		</div>
+	</div>
+<xf:elseif is="$searched" />
+	<div class="blockMessage">{{ phrase('no_results_found') }}</div>
+</xf:if>

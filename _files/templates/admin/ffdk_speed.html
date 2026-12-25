@@ -1,0 +1,38 @@
+<xf:title>{{ phrase('ffdk_speed_checker') }}</xf:title>
+<xf:description>{{ phrase('ffdk_speed_checker_explain') }}</xf:description>
+<xf:css src="ffdk_admin.less" />
+<xf:js src="forumforge/devkit/speed.js" />
+
+<div class="block js-ffdkSpeed">
+	<div class="block-container">
+		<div class="block-body">
+			<xf:textarearow name="pages" value="{$pages}" rows="5" autosize="true" code="true" class="js-ffdkPages"
+				label="{{ phrase('ffdk_pages_to_measure') }}" explain="{{ phrase('ffdk_pages_to_measure_explain') }}" />
+			<xf:numberboxrow name="rounds" value="5" min="1" max="20" class="js-ffdkRounds"
+				label="{{ phrase('ffdk_times_to_measure') }}" explain="{{ phrase('ffdk_times_to_measure_explain') }}" />
+		</div>
+		<div class="block-footer">
+			<xf:button class="button--primary js-ffdkStart">{{ phrase('ffdk_start_measuring') }}</xf:button>
+			<span class="js-ffdkStatus ffdkStatus" role="status"></span>
+		</div>
+	</div>
+</div>
+
+<div class="js-ffdkResults"></div>
+<script type="application/json" class="js-ffdkText">
+{
+	"measuring": "{{ phrase('ffdk_measuring_x_of_y')|escape('json') }}",
+	"done": "{{ phrase('ffdk_measuring_done')|escape('json') }}",
+	"failed": "{{ phrase('ffdk_measuring_failed')|escape('json') }}",
+	"otherSite": "{{ phrase('ffdk_page_on_other_site')|escape('json') }}",
+	"addon": "{{ phrase('add_on')|escape('json') }}",
+	"queries": "{{ phrase('ffdk_ui.queries')|escape('json') }}",
+	"db": "{{ phrase('ffdk_ui.time_queries')|escape('json') }}",
+	"templates": "{{ phrase('ffdk_ui.time_templates')|escape('json') }}",
+	"listeners": "{{ phrase('ffdk_ui.time_listeners')|escape('json') }}",
+	"total": "{{ phrase('ffdk_ui.time_total')|escape('json') }}",
+	"summary": "{{ phrase('ffdk_page_summary_x')|escape('json') }}",
+	"all": "{{ phrase('ffdk_average_of_all_pages')|escape('json') }}",
+	"note": "{{ phrase('ffdk_ui.speed_note')|escape('json') }}"
+}
+</script>

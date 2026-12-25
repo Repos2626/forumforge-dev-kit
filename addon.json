@@ -1,0 +1,23 @@
+{
+    "legacy_addon_id": "",
+    "title": "[ForumF] Developer kit",
+    "description": "Free tools for add-on developers and style makers: page inspector, class search, release checker, speed checker and demo filler.",
+    "version_id": 1000070,
+    "version_string": "1.0.0",
+    "dev": "ForumForge",
+    "dev_url": "https://forumforge.org/",
+    "faq_url": "",
+    "support_url": "https://forumforge.org/threads/31953/",
+    "extra_urls": [],
+    "require": {
+        "XF": [
+            2030070,
+            "XenForo 2.3.0"
+        ],
+        "php": [
+            "8.0.0",
+            "PHP 8.0.0"
+        ]
+    },
+    "icon": "fa-code"
+}

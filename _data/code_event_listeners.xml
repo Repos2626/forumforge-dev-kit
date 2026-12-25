@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<code_event_listeners>
+  <listener event_id="app_setup" execute_order="1" callback_class="ForumForge\DevKit\Listener" callback_method="appSetup" active="1" hint="" description="Developer kit: starts measuring when the toolbar is open"/>
+  <listener event_id="app_pub_start_end" execute_order="1" callback_class="ForumForge\DevKit\Listener" callback_method="appPubStartEnd" active="1" hint="" description="Developer kit: checks who the visitor is"/>
+  <listener event_id="app_pub_complete" execute_order="9000" callback_class="ForumForge\DevKit\Listener" callback_method="appPubComplete" active="1" hint="" description="Developer kit: adds the toolbar to the page"/>
+</code_event_listeners>

@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<templates>
+  <template type="admin" title="ffdk_admin.less" version_id="1000070" version_string="1.0.0"><![CDATA[.ffdkCode
+{
+	font-family: @xf-fontFamilyCode;
+	font-size: @xf-fontSizeSmall;
+	overflow-wrap: anywhere;
+
+	&--main
+	{
+		font-weight: @xf-fontWeightHeavy;
+	}
+}
+
+.ffdkSelector
+{
+	display: block;
+}
+
+.ffdkCounts
+{
+	display: flex;
+	flex-wrap: wrap;
+	gap: @xf-paddingMedium;
+}
+
+.ffdkLevel
+{
+	display: inline-block;
+	padding: 1px 7px;
+	border-radius: @xf-borderRadiusSmall;
+	font-size: @xf-fontSizeSmall;
+	white-space: nowrap;
+
+	&--problem { background: @xf-errorBg; color: @xf-errorColor; }
+	&--warning { background: @xf-warningBg; color: @xf-warningColor; }
+	&--note { background: @xf-contentAltBg; color: @xf-textColorDimmed; }
+}
+
+.ffdkFine
+{
+	color: @xf-textColorMuted;
+}
+
+.ffdkStatus
+{
+	margin-left: @xf-paddingMedium;
+}
+
+.ffdkNumber
+{
+	text-align: right;
+	white-space: nowrap;
+	font-variant-numeric: tabular-nums;
+}
+
+.ffdkTable
+{
+	overflow-x: auto;
+}]]></template>
+  <template type="admin" title="ffdk_class_view" version_id="1000070" version_string="1.0.0"><![CDATA[<xf:title>{$details.class}</xf:title>
+<xf:css src="ffdk_admin.less" />
+
+<div class="block">
+	<div class="block-container">
+		<div class="block-body">
+			<xf:formrow label="{{ phrase('ffdk_kind_of_class') }}" rowtype="noColonBottom">
+				<div>{$kind}<xf:if is="$details.abstract"> ({{ phrase('ffdk_abstract') }})</xf:if></div>
+				<div class="formRow-explain">{$kindExplain}</div>
+			</xf:formrow>
+			<xf:if is="$details.doc">
+				<xf:formrow label="{{ phrase('description') }}">{$details.doc}</xf:formrow>
+			</xf:if>
+			<xf:formrow label="{{ phrase('ffdk_file') }}"><span class="ffdkCode">{$details.file}:{$details.line}</span></xf:formrow>
+			<xf:formrow label="{{ phrase('add_on') }}">{$details.addon}</xf:formrow>
+			<xf:if is="$details.table">
+				<xf:formrow label="{{ phrase('ffdk_database_table') }}"><span class="ffdkCode">{$details.table}</span></xf:formrow>
+			</xf:if>
+			<xf:if is="$details.base">
+				<xf:formrow label="{{ phrase('ffdk_extends') }}"><a href="{{ link('dev-kit/classes/view', null, {'class': $details.base}) }}" class="ffdkCode">{$details.base}</a></xf:formrow>
+			<xf:elseif is="$details.parent" />
+				<xf:formrow label="{{ phrase('ffdk_extends') }}">
+					<xf:if is="$details.parent_known"><a href="{{ link('dev-kit/classes/view', null, {'class': $details.parent}) }}" class="ffdkCode">{$details.parent}</a><xf:else /><span class="ffdkCode">{$details.parent}</span></xf:if>
+				</xf:formrow>
+			</xf:if>
+			<xf:if is="$details.usage">
+				<xf:formrow label="{{ phrase('ffdk_use_it_in_code') }}" explain="{{ phrase('ffdk_short_name_x', {'name': $details.short}) }}"><code class="ffdkCode">{$details.usage}</code></xf:formrow>
+			</xf:if>
+			<xf:formrow label="{{ phrase('ffdk_extended_by') }}">
+				<xf:if is="$details.extensions is not empty">
+					<ul class="listPlain">
+						<xf:foreach loop="$details.extensions" value="$extension">
+							<li>{$extension.addon}: <a href="{{ link('dev-kit/classes/view', null, {'class': $extension.class}) }}" class="ffdkCode">{$extension.class}</a></li>
+						</xf:foreach>
+					</ul>
+				<xf:else />
+					{{ phrase('ffdk_no_addon_extends_this') }}
+				</xf:if>
+			</xf:formrow>
+		</div>
+	</div>
+</div>
+
+<xf:if is="$details.methods is not empty">
+	<div class="block">
+		<div class="block-container">
+			<h2 class="block-header">{{ phrase('ffdk_methods') }}</h2>
+			<div class="block-body">
+				<xf:datalist>
+					<xf:foreach loop="$details.methods" value="$method">
+						<xf:datarow rowclass="dataList-row--noHover">
+							<xf:cell class="dataList-cell--main">
+								<span class="ffdkCode ffdkCode--main">{$method.signature}</span>
+								<xf:if is="$method.doc"><div class="dataList-subRow">{$method.doc}</div></xf:if>
+							</xf:cell>
+							<xf:cell class="dataList-cell--min"><span class="ffdkCode">{$method.visibility}<xf:if is="$method.static"> static</xf:if></span></xf:cell>
+							<xf:cell class="dataList-cell--min">{{ phrase('ffdk_line_x', {'line': $method.line}) }}</xf:cell>
+						</xf:datarow>
+					</xf:foreach>
+				</xf:datalist>
+			</div>
+		</div>
+	</div>
+</xf:if>]]></template>
+  <template type="admin" title="ffdk_classes" version_id="1000070" version_string="1.0.0"><![CDATA[<xf:title>{{ phrase('ffdk_class_search') }}</xf:title>
+<xf:description>{{ phrase('ffdk_class_search_explain') }}</xf:description>
+<xf:css src="ffdk_admin.less" />
+
+<div class="block">
+	<h2 class="block-tabHeader tabs hScroller" data-xf-init="h-scroller">
+		<span class="hScroller-scroll">
+			<a href="{{ link('dev-kit/classes', null, {'type': 'php', 'q': $input.q}) }}" class="tabs-tab {{ $input.type == 'php' ? 'is-active' : '' }}">{{ phrase('ffdk_php_classes') }}</a>
+			<a href="{{ link('dev-kit/classes', null, {'type': 'css', 'q': $input.q}) }}" class="tabs-tab {{ $input.type == 'css' ? 'is-active' : '' }}">{{ phrase('ffdk_css_classes') }}</a>
+		</span>
+	</h2>
+	<xf:form action="{{ link('dev-kit/classes') }}" method="get" class="block-container">
+		<div class="block-body">
+			<input type="hidden" name="type" value="{$input.type}" />
+			<xf:textboxrow name="q" value="{$input.q}" autofocus="autofocus" autocomplete="off" spellcheck="false" type="search"
+				label="{{ phrase('ffdk_part_of_class_name') }}"
+				explain="{{ $input.type == 'css' ? phrase('ffdk_part_of_css_name_explain') : phrase('ffdk_part_of_php_name_explain') }}" />
+			<xf:if is="$input.type == 'php'">
+				<xf:selectrow name="kind" value="{$input.kind}" label="{{ phrase('ffdk_kind_of_class') }}">
+					<xf:option value="">{{ phrase('any') }}</xf:option>
+					<xf:options source="$kinds" />
+				</xf:selectrow>
+				<xf:selectrow name="addon_id" value="{$input.addon_id}" label="{{ phrase('add_on') }}">
+					<xf:option value="">{{ phrase('any') }}</xf:option>
+					<xf:option value="XF">XenForo</xf:option>
+					<xf:options source="$addOns" />
+				</xf:selectrow>
+			<xf:else />
+				<xf:selectrow name="style_id" value="{$input.style_id}" label="{{ phrase('style') }}">
+					<xf:options source="$styles" />
+				</xf:selectrow>
+			</xf:if>
+		</div>
+		<xf:submitrow icon="search" submit="{{ phrase('button.search') }}" />
+	</xf:form>
+</div>
+
+<xf:if is="$results is not empty">
+	<div class="block">
+		<div class="block-container">
+			<h2 class="block-header">{{ phrase('ffdk_results') }}</h2>
+			<div class="block-body">
+				<xf:datalist>
+					<xf:if is="$input.type == 'php'">
+						<xf:foreach loop="$results" value="$result">
+							<xf:datarow rowclass="dataList-row--noHover">
+								<xf:cell class="dataList-cell--main">
+									<a href="{{ link('dev-kit/classes/view', null, {'class': $result.class}) }}" class="ffdkCode ffdkCode--main">{$result.class}</a>
+									<div class="dataList-subRow ffdkCode">{$result.file}</div>
+									<xf:if is="$result.by">
+										<div class="dataList-subRow">{{ phrase('ffdk_extended_by_x', {'addons': $result.by}) }}</div>
+									</xf:if>
+								</xf:cell>
+								<xf:cell>{$kinds.{$result.kind}}<xf:if is="$result.short"><div class="dataList-subRow ffdkCode">{$result.short}</div></xf:if></xf:cell>
+								<xf:cell>{$result.addon}</xf:cell>
+							</xf:datarow>
+						</xf:foreach>
+					<xf:else />
+						<xf:foreach loop="$results" value="$result">
+							<xf:datarow rowclass="dataList-row--noHover">
+								<xf:cell class="dataList-cell--main">
+									<span class="ffdkCode ffdkCode--main">.{$result.class}</span>
+									<xf:foreach loop="$result.rules" value="$rule">
+										<div class="dataList-subRow">
+											<xf:if is="$rule.link && $xf.visitor.hasAdminPermission('style')"><a href="{$rule.link}" class="ffdkCode">{$rule.template}</a><xf:else /><span class="ffdkCode">{$rule.template}</span></xf:if>,
+											{{ phrase('ffdk_line_x', {'line': $rule.line}) }}<xf:if is="$rule.addon"> · {$rule.addon}</xf:if>
+											<span class="ffdkCode ffdkSelector">{$rule.selector}</span>
+										</div>
+									</xf:foreach>
+									<xf:if is="$result.more">
+										<div class="dataList-subRow">{{ $result.more == 1 ? phrase('ffdk_and_one_more_place') : phrase('ffdk_and_x_more_places', {'number': number($result.more)}) }}</div>
+									</xf:if>
+								</xf:cell>
+							</xf:datarow>
+						</xf:foreach>
+					</xf:if>
+				</xf:datalist>
+			</div>
+			<div class="block-footer">
+				<span class="block-footer-counter">{{ phrase('showing_x_of_y_items', {'count': number(count($results)), 'total': number($total)}) }}</span>
+			</div>
+		</div>
+	</div>
+<xf:elseif is="$searched" />
+	<div class="blockMessage">{{ phrase('no_results_found') }}</div>
+</xf:if>]]></template>
+  <template type="admin" title="ffdk_demo" version_id="1000070" version_string="1.0.0"><![CDATA[<xf:title>{{ phrase('ffdk_demo_filler') }}</xf:title>
+<xf:description>{{ phrase('ffdk_demo_filler_explain') }}</xf:description>
+
+<xf:if is="$hasContent">
+	<div class="block">
+		<div class="block-container">
+			<h2 class="block-header">{{ phrase('ffdk_example_content_now') }}</h2>
+			<div class="block-body">
+				<xf:formrow label="{{ phrase('members') }}">{$counts.user|number}</xf:formrow>
+				<xf:formrow label="{{ phrase('threads') }}">{$counts.thread|number}</xf:formrow>
+				<xf:formrow label="{{ phrase('ffdk_categories_and_forums') }}">{$counts.node|number}</xf:formrow>
+			</div>
+			<div class="block-footer">
+				<span class="block-footer-controls"><xf:button href="{{ link('dev-kit/demo/remove') }}" icon="delete" overlay="true">{{ phrase('ffdk_remove_example_content') }}</xf:button></span>
+			</div>
+		</div>
+	</div>
+</xf:if>
+
+<xf:form action="{{ link('dev-kit/demo') }}" class="block" ajax="true">
+	<div class="block-container">
+		<h2 class="block-header">{{ phrase('ffdk_add_example_content') }}</h2>
+		<div class="block-body">
+			<xf:numberboxrow name="members" value="{{ $hasContent ? 0 : 20 }}" min="0" max="{$max.members}" label="{{ phrase('members') }}" explain="{{ phrase('ffdk_demo_members_explain') }}" />
+			<xf:numberboxrow name="threads" value="30" min="0" max="{$max.threads}" label="{{ phrase('threads') }}" explain="{{ phrase('ffdk_demo_threads_explain') }}" />
+			<xf:numberboxrow name="replies" value="8" min="0" max="{$max.replies}" label="{{ phrase('ffdk_most_replies_per_thread') }}" />
+			<xf:radiorow name="pictures" value="1" label="{{ phrase('ffdk_add_pictures') }}" explain="{{ phrase('ffdk_add_pictures_explain') }}">
+				<xf:option value="1">{{ phrase('yes') }}</xf:option>
+				<xf:option value="0">{{ phrase('no') }}</xf:option>
+			</xf:radiorow>
+			<xf:radiorow name="reactions" value="1" label="{{ phrase('ffdk_add_reactions') }}">
+				<xf:option value="1">{{ phrase('yes') }}</xf:option>
+				<xf:option value="0">{{ phrase('no') }}</xf:option>
+			</xf:radiorow>
+			<xf:checkboxrow label="{{ phrase('ffdk_please_confirm') }}">
+				<xf:option name="confirm" value="1">{{ phrase('ffdk_demo_confirm') }}</xf:option>
+			</xf:checkboxrow>
+		</div>
+		<xf:submitrow icon="add" submit="{{ phrase('ffdk_add_example_content') }}" />
+	</div>
+</xf:form>]]></template>
+  <template type="admin" title="ffdk_demo_remove" version_id="1000070" version_string="1.0.0"><![CDATA[<xf:title>{{ phrase('ffdk_remove_example_content') }}</xf:title>
+
+<xf:form action="{{ link('dev-kit/demo/remove') }}" class="block" ajax="true">
+	<div class="block-container">
+		<div class="block-body">
+			<xf:inforow>{{ phrase('ffdk_remove_example_content_confirm') }}</xf:inforow>
+		</div>
+		<xf:submitrow icon="delete" submit="{{ phrase('ffdk_remove_example_content') }}" rowtype="simple" />
+	</div>
+</xf:form>]]></template>
+  <template type="admin" title="ffdk_release" version_id="1000070" version_string="1.0.0"><![CDATA[<xf:title>{{ phrase('ffdk_release_checker') }}</xf:title>
+<xf:description>{{ phrase('ffdk_release_checker_explain') }}</xf:description>
+<xf:css src="ffdk_admin.less" />
+
+<xf:form action="{{ link('dev-kit/release') }}" method="get" class="block">
+	<div class="block-container">
+		<div class="block-body">
+			<xf:selectrow name="addon_id" value="{$addOnId}" label="{{ phrase('add_on') }}" explain="{{ phrase('ffdk_release_addon_explain') }}">
+				<xf:options source="$addOns" />
+			</xf:selectrow>
+		</div>
+		<xf:submitrow icon="search" submit="{{ phrase('ffdk_check_addon') }}" />
+	</div>
+</xf:form>
+
+<xf:if is="$results">
+	<div class="block">
+		<div class="block-container">
+			<h2 class="block-header">{$title}</h2>
+			<div class="block-body block-row ffdkCounts">
+				<span class="ffdkLevel ffdkLevel--problem">{{ $counts.problem == 1 ? phrase('ffdk_one_problem') : phrase('ffdk_x_problems', {'number': number($counts.problem)}) }}</span>
+				<span class="ffdkLevel ffdkLevel--warning">{{ $counts.warning == 1 ? phrase('ffdk_one_warning') : phrase('ffdk_x_warnings', {'number': number($counts.warning)}) }}</span>
+				<span class="ffdkLevel ffdkLevel--note">{{ $counts.note == 1 ? phrase('ffdk_one_note') : phrase('ffdk_x_notes', {'number': number($counts.note)}) }}</span>
+			</div>
+			<xf:foreach loop="$results" key="$group" value="$section">
+				<h3 class="block-formSectionHeader">
+					<span class="block-formSectionHeader-aligner">{$section.title}</span>
+				</h3>
+				<div class="block-body">
+					<xf:if is="$section.list is not empty">
+						<xf:datalist>
+							<xf:foreach loop="$section.list" value="$entry">
+								<xf:datarow rowclass="dataList-row--noHover">
+									<xf:cell class="dataList-cell--min"><span class="ffdkLevel ffdkLevel--{$entry.level}">{{ phrase_dynamic('ffdk_level.' . $entry.level) }}</span></xf:cell>
+									<xf:cell class="dataList-cell--main">
+										{$entry.text}
+										<xf:if is="$entry.file"><div class="dataList-subRow ffdkCode">{$entry.file}<xf:if is="$entry.line">:{$entry.line}</xf:if></div></xf:if>
+									</xf:cell>
+								</xf:datarow>
+							</xf:foreach>
+						</xf:datalist>
+					<xf:else />
+						<div class="block-row ffdkFine"><xf:fa icon="fa-check" /> {$section.explain}</div>
+					</xf:if>
+				</div>
+			</xf:foreach>
+			<div class="block-footer">
+				<span class="block-footer-controls">
+					<xf:button icon="copy" data-xf-init="copy-to-clipboard" data-copy-text="{$text}" data-success="{{ phrase('ffdk_report_copied') }}">{{ phrase('ffdk_copy_report') }}</xf:button>
+				</span>
+			</div>
+		</div>
+	</div>
+	<div class="block-outer">{{ phrase('ffdk_command_line_x', {'command': 'php cmd.php ff-devkit:check ' . $addOnId}) }}</div>
+</xf:if>]]></template>
+  <template type="admin" title="ffdk_speed" version_id="1000070" version_string="1.0.0"><![CDATA[<xf:title>{{ phrase('ffdk_speed_checker') }}</xf:title>
+<xf:description>{{ phrase('ffdk_speed_checker_explain') }}</xf:description>
+<xf:css src="ffdk_admin.less" />
+<xf:js src="forumforge/devkit/speed.js" />
+
+<div class="block js-ffdkSpeed">
+	<div class="block-container">
+		<div class="block-body">
+			<xf:textarearow name="pages" value="{$pages}" rows="5" autosize="true" code="true" class="js-ffdkPages"
+				label="{{ phrase('ffdk_pages_to_measure') }}" explain="{{ phrase('ffdk_pages_to_measure_explain') }}" />
+			<xf:numberboxrow name="rounds" value="5" min="1" max="20" class="js-ffdkRounds"
+				label="{{ phrase('ffdk_times_to_measure') }}" explain="{{ phrase('ffdk_times_to_measure_explain') }}" />
+		</div>
+		<div class="block-footer">
+			<xf:button class="button--primary js-ffdkStart">{{ phrase('ffdk_start_measuring') }}</xf:button>
+			<span class="js-ffdkStatus ffdkStatus" role="status"></span>
+		</div>
+	</div>
+</div>
+
+<div class="js-ffdkResults"></div>
+<script type="application/json" class="js-ffdkText">
+{
+	"measuring": "{{ phrase('ffdk_measuring_x_of_y')|escape('json') }}",
+	"done": "{{ phrase('ffdk_measuring_done')|escape('json') }}",
+	"failed": "{{ phrase('ffdk_measuring_failed')|escape('json') }}",
+	"otherSite": "{{ phrase('ffdk_page_on_other_site')|escape('json') }}",
+	"addon": "{{ phrase('add_on')|escape('json') }}",
+	"queries": "{{ phrase('ffdk_ui.queries')|escape('json') }}",
+	"db": "{{ phrase('ffdk_ui.time_queries')|escape('json') }}",
+	"templates": "{{ phrase('ffdk_ui.time_templates')|escape('json') }}",
+	"listeners": "{{ phrase('ffdk_ui.time_listeners')|escape('json') }}",
+	"total": "{{ phrase('ffdk_ui.time_total')|escape('json') }}",
+	"summary": "{{ phrase('ffdk_page_summary_x')|escape('json') }}",
+	"all": "{{ phrase('ffdk_average_of_all_pages')|escape('json') }}",
+	"note": "{{ phrase('ffdk_ui.speed_note')|escape('json') }}"
+}
+</script>]]></template>
+</templates>

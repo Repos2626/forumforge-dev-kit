@@ -1,0 +1,10 @@
+<xf:title>{{ phrase('ffdk_remove_example_content') }}</xf:title>
+
+<xf:form action="{{ link('dev-kit/demo/remove') }}" class="block" ajax="true">
+	<div class="block-container">
+		<div class="block-body">
+			<xf:inforow>{{ phrase('ffdk_remove_example_content_confirm') }}</xf:inforow>
+		</div>
+		<xf:submitrow icon="delete" submit="{{ phrase('ffdk_remove_example_content') }}" rowtype="simple" />
+	</div>
+</xf:form>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<options>
+  <option option_id="ffdkCssClasses" edit_format="radio" data_type="unsigned_integer" advanced="0">
+    <default_value>1</default_value>
+    <edit_format_params>1={{ phrase(&apos;yes&apos;) }}
+0={{ phrase(&apos;no&apos;) }}</edit_format_params>
+    <relation group_id="ffdk" display_order="10"/>
+  </option>
+  <option option_id="ffdkTemplates" edit_format="radio" data_type="unsigned_integer" advanced="0">
+    <default_value>1</default_value>
+    <edit_format_params>1={{ phrase(&apos;yes&apos;) }}
+0={{ phrase(&apos;no&apos;) }}</edit_format_params>
+    <relation group_id="ffdk" display_order="20"/>
+  </option>
+  <option option_id="ffdkPhpClasses" edit_format="radio" data_type="unsigned_integer" advanced="0">
+    <default_value>1</default_value>
+    <edit_format_params>1={{ phrase(&apos;yes&apos;) }}
+0={{ phrase(&apos;no&apos;) }}</edit_format_params>
+    <relation group_id="ffdk" display_order="30"/>
+  </option>
+  <option option_id="ffdkSpeedChecker" edit_format="radio" data_type="unsigned_integer" advanced="0">
+    <default_value>1</default_value>
+    <edit_format_params>1={{ phrase(&apos;yes&apos;) }}
+0={{ phrase(&apos;no&apos;) }}</edit_format_params>
+    <relation group_id="ffdk" display_order="40"/>
+  </option>
+  <option option_id="ffdkClassSearch" edit_format="radio" data_type="unsigned_integer" advanced="0">
+    <default_value>1</default_value>
+    <edit_format_params>1={{ phrase(&apos;yes&apos;) }}
+0={{ phrase(&apos;no&apos;) }}</edit_format_params>
+    <relation group_id="ffdk" display_order="50"/>
+  </option>
+  <option option_id="ffdkReleaseChecker" edit_format="radio" data_type="unsigned_integer" advanced="0">
+    <default_value>1</default_value>
+    <edit_format_params>1={{ phrase(&apos;yes&apos;) }}
+0={{ phrase(&apos;no&apos;) }}</edit_format_params>
+    <relation group_id="ffdk" display_order="60"/>
+  </option>
+  <option option_id="ffdkDemoFiller" edit_format="radio" data_type="unsigned_integer" advanced="0">
+    <default_value>1</default_value>
+    <edit_format_params>1={{ phrase(&apos;yes&apos;) }}
+0={{ phrase(&apos;no&apos;) }}</edit_format_params>
+    <relation group_id="ffdk" display_order="70"/>
+  </option>
+  <option option_id="ffdkButtonSide" edit_format="radio" data_type="string" advanced="0">
+    <default_value>left</default_value>
+    <edit_format_params>left={{ phrase(&apos;ffdk_bottom_left&apos;) }}
+right={{ phrase(&apos;ffdk_bottom_right&apos;) }}</edit_format_params>
+    <relation group_id="ffdk" display_order="80"/>
+  </option>
+</options>

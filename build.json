@@ -1,0 +1,8 @@
+{
+    "additional_files": [
+        "js/forumforge/devkit"
+    ],
+    "minify": [],
+    "rollup": [],
+    "exec": []
+}

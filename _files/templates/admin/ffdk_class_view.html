@@ -1,0 +1,64 @@
+<xf:title>{$details.class}</xf:title>
+<xf:css src="ffdk_admin.less" />
+
+<div class="block">
+	<div class="block-container">
+		<div class="block-body">
+			<xf:formrow label="{{ phrase('ffdk_kind_of_class') }}" rowtype="noColonBottom">
+				<div>{$kind}<xf:if is="$details.abstract"> ({{ phrase('ffdk_abstract') }})</xf:if></div>
+				<div class="formRow-explain">{$kindExplain}</div>
+			</xf:formrow>
+			<xf:if is="$details.doc">
+				<xf:formrow label="{{ phrase('description') }}">{$details.doc}</xf:formrow>
+			</xf:if>
+			<xf:formrow label="{{ phrase('ffdk_file') }}"><span class="ffdkCode">{$details.file}:{$details.line}</span></xf:formrow>
+			<xf:formrow label="{{ phrase('add_on') }}">{$details.addon}</xf:formrow>
+			<xf:if is="$details.table">
+				<xf:formrow label="{{ phrase('ffdk_database_table') }}"><span class="ffdkCode">{$details.table}</span></xf:formrow>
+			</xf:if>
+			<xf:if is="$details.base">
+				<xf:formrow label="{{ phrase('ffdk_extends') }}"><a href="{{ link('dev-kit/classes/view', null, {'class': $details.base}) }}" class="ffdkCode">{$details.base}</a></xf:formrow>
+			<xf:elseif is="$details.parent" />
+				<xf:formrow label="{{ phrase('ffdk_extends') }}">
+					<xf:if is="$details.parent_known"><a href="{{ link('dev-kit/classes/view', null, {'class': $details.parent}) }}" class="ffdkCode">{$details.parent}</a><xf:else /><span class="ffdkCode">{$details.parent}</span></xf:if>
+				</xf:formrow>
+			</xf:if>
+			<xf:if is="$details.usage">
+				<xf:formrow label="{{ phrase('ffdk_use_it_in_code') }}" explain="{{ phrase('ffdk_short_name_x', {'name': $details.short}) }}"><code class="ffdkCode">{$details.usage}</code></xf:formrow>
+			</xf:if>
+			<xf:formrow label="{{ phrase('ffdk_extended_by') }}">
+				<xf:if is="$details.extensions is not empty">
+					<ul class="listPlain">
+						<xf:foreach loop="$details.extensions" value="$extension">
+							<li>{$extension.addon}: <a href="{{ link('dev-kit/classes/view', null, {'class': $extension.class}) }}" class="ffdkCode">{$extension.class}</a></li>
+						</xf:foreach>
+					</ul>
+				<xf:else />
+					{{ phrase('ffdk_no_addon_extends_this') }}
+				</xf:if>
+			</xf:formrow>
+		</div>
+	</div>
+</div>
+
+<xf:if is="$details.methods is not empty">
+	<div class="block">
+		<div class="block-container">
+			<h2 class="block-header">{{ phrase('ffdk_methods') }}</h2>
+			<div class="block-body">
+				<xf:datalist>
+					<xf:foreach loop="$details.methods" value="$method">
+						<xf:datarow rowclass="dataList-row--noHover">
+							<xf:cell class="dataList-cell--main">
+								<span class="ffdkCode ffdkCode--main">{$method.signature}</span>
+								<xf:if is="$method.doc"><div class="dataList-subRow">{$method.doc}</div></xf:if>
+							</xf:cell>
+							<xf:cell class="dataList-cell--min"><span class="ffdkCode">{$method.visibility}<xf:if is="$method.static"> static</xf:if></span></xf:cell>
+							<xf:cell class="dataList-cell--min">{{ phrase('ffdk_line_x', {'line': $method.line}) }}</xf:cell>
+						</xf:datarow>
+					</xf:foreach>
+				</xf:datalist>
+			</div>
+		</div>
+	</div>
+</xf:if>

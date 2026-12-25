@@ -1,0 +1,55 @@
+<xf:title>{{ phrase('ffdk_release_checker') }}</xf:title>
+<xf:description>{{ phrase('ffdk_release_checker_explain') }}</xf:description>
+<xf:css src="ffdk_admin.less" />
+
+<xf:form action="{{ link('dev-kit/release') }}" method="get" class="block">
+	<div class="block-container">
+		<div class="block-body">
+			<xf:selectrow name="addon_id" value="{$addOnId}" label="{{ phrase('add_on') }}" explain="{{ phrase('ffdk_release_addon_explain') }}">
+				<xf:options source="$addOns" />
+			</xf:selectrow>
+		</div>
+		<xf:submitrow icon="search" submit="{{ phrase('ffdk_check_addon') }}" />
+	</div>
+</xf:form>
+
+<xf:if is="$results">
+	<div class="block">
+		<div class="block-container">
+			<h2 class="block-header">{$title}</h2>
+			<div class="block-body block-row ffdkCounts">
+				<span class="ffdkLevel ffdkLevel--problem">{{ $counts.problem == 1 ? phrase('ffdk_one_problem') : phrase('ffdk_x_problems', {'number': number($counts.problem)}) }}</span>
+				<span class="ffdkLevel ffdkLevel--warning">{{ $counts.warning == 1 ? phrase('ffdk_one_warning') : phrase('ffdk_x_warnings', {'number': number($counts.warning)}) }}</span>
+				<span class="ffdkLevel ffdkLevel--note">{{ $counts.note == 1 ? phrase('ffdk_one_note') : phrase('ffdk_x_notes', {'number': number($counts.note)}) }}</span>
+			</div>
+			<xf:foreach loop="$results" key="$group" value="$section">
+				<h3 class="block-formSectionHeader">
+					<span class="block-formSectionHeader-aligner">{$section.title}</span>
+				</h3>
+				<div class="block-body">
+					<xf:if is="$section.list is not empty">
+						<xf:datalist>
+							<xf:foreach loop="$section.list" value="$entry">
+								<xf:datarow rowclass="dataList-row--noHover">
+									<xf:cell class="dataList-cell--min"><span class="ffdkLevel ffdkLevel--{$entry.level}">{{ phrase_dynamic('ffdk_level.' . $entry.level) }}</span></xf:cell>
+									<xf:cell class="dataList-cell--main">
+										{$entry.text}
+										<xf:if is="$entry.file"><div class="dataList-subRow ffdkCode">{$entry.file}<xf:if is="$entry.line">:{$entry.line}</xf:if></div></xf:if>
+									</xf:cell>
+								</xf:datarow>
+							</xf:foreach>
+						</xf:datalist>
+					<xf:else />
+						<div class="block-row ffdkFine"><xf:fa icon="fa-check" /> {$section.explain}</div>
+					</xf:if>
+				</div>
+			</xf:foreach>
+			<div class="block-footer">
+				<span class="block-footer-controls">
+					<xf:button icon="copy" data-xf-init="copy-to-clipboard" data-copy-text="{$text}" data-success="{{ phrase('ffdk_report_copied') }}">{{ phrase('ffdk_copy_report') }}</xf:button>
+				</span>
+			</div>
+		</div>
+	</div>
+	<div class="block-outer">{{ phrase('ffdk_command_line_x', {'command': 'php cmd.php ff-devkit:check ' . $addOnId}) }}</div>
+</xf:if>
