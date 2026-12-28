@@ -11,6 +11,7 @@ use XF\Util\File;
 
 class Setup extends AbstractSetup
 {
+	use NameCheck;
 	use StepRunnerInstallTrait;
 	use StepRunnerUpgradeTrait;
 	use StepRunnerUninstallTrait;
